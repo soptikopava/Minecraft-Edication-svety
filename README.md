@@ -27,6 +27,8 @@ Tady najdeš připravené světy pro **Minecraft Education**, které můžeš po
 - `Šablona - plochý svět.mcworld`  
   → importovat jako běžný svět
 
+- `vezeni.mcstructure`
+  → importovat vezení pomocí Structure bloku do jakéhokoliv jiného světa
 ---
 
 ## 🚀 Použití
